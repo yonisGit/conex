@@ -1,5 +1,4 @@
 # ConEx: Human-Interpretable Saliency Maps via Concept-Aware Attribution [ICML 2026]
-# **Official PyTorch Implementation**
 
 
 ## Introduction
